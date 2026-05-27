@@ -1,4 +1,4 @@
-#para {
+/* #para {
     text-shadow: none;
     word-spacing: 4px;
     letter-spacing: 4px;
@@ -11,4 +11,12 @@
     font-weight: bold;
     font-style: bold;
 
+/* } */
+
+div {
+    font-size: 100px;
+}
+
+p {
+    font-size: 1 em;
 }
