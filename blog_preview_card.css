@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    background-color: rgb(173, 206, 53);
+    justify-content: center;
+    align-items: center;
+
+}
+
+.box {
+    border: double;
+    width: 100%;
+    max-width: 350px;
+    min-height: 500px;
+    padding: 20px;
+    background-color: azure;
+    box-shadow: 8px 8px black;
+    border-radius: 15px;
+
+    .btn {
+        padding: 10px;
+        background-color: rgb(223, 147, 34);
+        border-radius: 3px;
+    }
+
+
+    .img {
+        border-radius: 5px;
+    }
+
+    .profile {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .dp {
+        width: 40px;
+        height: 35px;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .container {
+        padding: 15px;
+    }
+
+    .box {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        padding: 15px;
+    }
+
+    .img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .box h3 {
+        font-size: 1.3rem;
+    }
+
+    .box p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    .btn {
+        padding: 8px 12px;
+        font-size: 0.8rem;
+    }
+
+    .dp {
+        width: 35px;
+        height: 35px;
+    }
+}
